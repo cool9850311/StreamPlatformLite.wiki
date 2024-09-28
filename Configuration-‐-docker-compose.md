@@ -9,7 +9,7 @@
 
 ### DISCORD_CLIENT_ID & DISCORD_CLIENT_SECRET
 - Create an application at [Discord Developer Portal](https://discord.com/developers/applications).
-- You will receive both the `Client ID` and `Client Secret` from Discord.
+- You can get both the `Client ID` and `Client Secret` from Oauth2 page.
 
   ![Discord OAuth Setup](https://github.com/cool9850311/StreamPlatformLite/blob/main/images/discord_oauth.png)
 
