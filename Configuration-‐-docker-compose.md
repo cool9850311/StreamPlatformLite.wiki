@@ -28,7 +28,10 @@
 - Example:  
   `example.com/api` → `google.com/api`
 
-### DISCORD_URL
+### NUXT_PUBLIC_BACKEND_URL & NUXT_PUBLIC_BACKEND_URL
+- Replace `https://example.com/api` with your actual BACKEND_URL.  
+- Example:  
+  `https://example.com/api` → `https://google.com/api`
 - Add the redirect URL in your Discord Application → OAuth2 → Redirects.  
   Example:  
   `https://example.com/api/oauth/discord`
@@ -36,7 +39,7 @@
 - Use the [OAuth2 URL Generator](https://discord.com/developers/docs/topics/oauth2#oauth2) to generate the authorization URL.  
   Required scopes: `identify`, `guilds.members.read`.
 
-- Example of `DISCORD_URL`:  
+- Example of `NUXT_PUBLIC_DISCORD_URL`:  
   ```
   https://discord.com/oauth2/authorize?client_id=YOUR_CLIENT_ID&response_type=code&redirect_uri=https%3A%2F%2Fexample.com%2Fapi%2Foauth%2Fdiscord&scope=guilds.members.read+identify
   ```
